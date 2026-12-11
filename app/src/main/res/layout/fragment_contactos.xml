@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollContactos"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ENCABEZADO -->
+        <TextView
+            android:id="@+id/txtTituloContactos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contáctanos"
+            android:textColor="#263B56"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDescripcionContactos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Estamos listos para ayudarte a organizar tu próxima aventura por el Perú."
+            android:textColor="#687586"
+            android:textSize="14sp"
+            android:lineSpacingExtra="3dp" />
+
+        <!-- CATÁLOGO TURÍSTICO -->
+        <TextView
+            android:id="@+id/txtTituloCatalogo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Destinos turísticos del Perú"
+            android:textColor="#263B56"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDescripcionCatalogo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Explora nuestros destinos y descubre tu próxima aventura."
+            android:textColor="#687586"
+            android:textSize="13sp" />
+
+        <!-- BUSCADOR REST GEOAPIFY -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardBuscadorGeoapify"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#E0E5ED"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Buscar otros destinos"
+                    android:textColor="#263B56"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/etBuscarDestino"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:hint="Ej. Machu Picchu, Paracas, Huaraz"
+                    android:inputType="textCapSentences"
+                    android:singleLine="true"
+                    android:padding="12dp"
+                    android:textColor="#263B56"
+                    android:textColorHint="#8793A3"
+                    android:backgroundTint="#6650A4" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBuscarDestino"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Buscar destino"
+                    android:textAllCaps="false"
+                    app:backgroundTint="#6650A4"
+                    app:cornerRadius="10dp" />
+
+                <!-- NUEVO BOTÓN: DESTINOS GUARDADOS -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDestinosGuardados"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="8dp"
+                    android:text="Ver destinos guardados"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#263B56"
+                    app:cornerRadius="10dp"
+                    app:icon="@android:drawable/ic_menu_save"
+                    app:iconGravity="textStart"
+                    app:iconTint="#FFFFFF" />
+
+                <ProgressBar
+                    android:id="@+id/progressBuscarDestino"
+                    style="?android:attr/progressBarStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/contenedorResultadosGeoapify"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CONTENEDOR DE LAS CINCO TARJETAS -->
+        <LinearLayout
+            android:id="@+id/contenedorDestinos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical" />
+
+        <!-- SECCIÓN DEL MAPA -->
+        <TextView
+            android:id="@+id/txtTituloMapa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Nuestra ubicación y destinos"
+            android:textColor="#263B56"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <!-- CONTENEDOR DEL MAPA -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardMapa"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#E0E5ED"
+            app:strokeWidth="1dp">
+
+            <org.osmdroid.views.MapView
+                android:id="@+id/mapView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Mapa turístico de ViajesPallin" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ATRIBUCIÓN CARTOGRÁFICA -->
+        <TextView
+            android:id="@+id/txtAtribucionMapa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:layout_marginTop="5dp"
+            android:text="© OpenStreetMap contributors | Geoapify"
+            android:textColor="#687586"
+            android:textSize="10sp" />
+
+        <!-- BOTÓN CÓMO LLEGAR -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnComoLlegar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="14dp"
+            android:text="Cómo llegar"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="#6650A4"
+            app:cornerRadius="12dp"
+            app:icon="@android:drawable/ic_menu_directions"
+            app:iconGravity="textStart"
+            app:iconPadding="10dp"
+            app:iconTint="#FFFFFF" />
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <TextView
+            android:id="@+id/txtTituloInformacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Información de contacto"
+            android:textColor="#263B56"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardInformacionContacto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#EDF0F5"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/txtPais"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:text="📍 Perú"
+                    android:textColor="#354457"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/txtDestinos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:text="🌎 Destinos turísticos nacionales"
+                    android:textColor="#354457"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/txtConsultas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:gravity="center_vertical"
+                    android:text="✉ Atención y consultas sobre reservas"
+                    android:textColor="#354457"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/txtPieContactos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="ViajesPallin - Descubre, explora y disfruta."
+                    android:textColor="#687586"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ESPACIO INFERIOR -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

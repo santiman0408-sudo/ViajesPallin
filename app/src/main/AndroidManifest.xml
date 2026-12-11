@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- PERMISOS DE CONEXIÓN A INTERNET Y MAPAS -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- PERMISOS DE UBICACIÓN GPS -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Clase04">
+
+        <!-- ACTIVIDAD DE INICIO DE SESIÓN -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- REGISTRO DE USUARIOS -->
+        <activity
+            android:name=".RegistroActivity"
+            android:exported="false" />
+
+        <!-- ACTIVIDAD PRINCIPAL -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- DETALLE DEL DESTINO -->
+        <activity
+            android:name=".DetalleDestinoActivity"
+            android:exported="false" />
+
+        <!-- RESERVAS TURÍSTICAS -->
+        <activity
+            android:name=".ReservaActivity"
+            android:exported="false" />
+
+        <!-- DETALLE DE RESERVA -->
+        <activity
+            android:name=".ReservaDetalleActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

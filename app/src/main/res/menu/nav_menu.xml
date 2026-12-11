@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Pantalla principal -->
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/home"
+            android:title="Home" />
+
+        <!-- Información de la empresa -->
+        <item
+            android:id="@+id/nav_nosotros"
+            android:icon="@drawable/cart"
+            android:title="Nosotros" />
+
+        <!-- Información de contacto y destinos -->
+        <item
+            android:id="@+id/nav_contactos"
+            android:icon="@drawable/contact"
+            android:title="Contactos y destinos" />
+
+        <!-- Formulario de contacto empresarial -->
+        <item
+            android:id="@+id/nav_contactos_empresa"
+            android:icon="@drawable/contact"
+            android:title="Contactos de la empresa" />
+
+        <!-- Reservas del usuario -->
+        <item
+            android:id="@+id/nav_reservas"
+            android:icon="@drawable/ic_reservas"
+            android:title="Mis reservas" />
+
+    </group>
+
+    <!-- Administración de trabajadores -->
+    <group
+        android:id="@+id/group_administracion"
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_trabajadores"
+            android:icon="@drawable/ic_reservas"
+            android:title="Gestión de trabajadores" />
+
+        <item
+            android:id="@+id/nav_salarios"
+            android:icon="@drawable/ic_reservas"
+            android:title="Salarios y planilla" />
+
+    </group>
+
+    <!-- Sesión -->
+    <group>
+
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@drawable/close"
+            android:title="Cerrar sesión" />
+
+    </group>
+
+</menu>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- FOTOGRAFÍA DEL DESTINO -->
+        <ImageView
+            android:id="@+id/imgDestino"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Fotografía del destino turístico"
+            android:background="#E7EAF8"
+            android:src="@drawable/destino_cusco" />
+
+        <!-- INFORMACIÓN DEL DESTINO -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- NOMBRE -->
+            <TextView
+                android:id="@+id/txtNombreDestino"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cusco"
+                android:textColor="#24334A"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <!-- DEPARTAMENTO -->
+            <TextView
+                android:id="@+id/txtDepartamentoDestino"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Departamento de Cusco"
+                android:textColor="#6751A4"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- DESCRIPCIÓN -->
+            <TextView
+                android:id="@+id/txtDescripcionDestino"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Descubre este maravilloso destino turístico del Perú."
+                android:textColor="#626B78"
+                android:textSize="14sp"
+                android:lineSpacingExtra="3dp" />
+
+            <!-- BOTÓN VER DETALLE -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnVerDestino"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="14dp"
+                android:text="Ver destino en el mapa"
+                android:textAllCaps="false"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                app:backgroundTint="#6751A4"
+                app:cornerRadius="10dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
