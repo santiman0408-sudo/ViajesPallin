@@ -76,7 +76,7 @@ La clave API debe configurarse localmente mediante `local.properties`. No debe p
 
 ### Evidencia de consumo REST
 
-![Tráfico de red de Geoapify](evidencias/API%20REST%20Geoapify/Tr%C3%A1fico%20de%20red%20de%20Geoapify.png)
+![Tráfico de red de Geoapify](D:\ViajesPallin\evidencias\API REST Geoapify\Tráfico de red de Geoapify.png)
 
 ## 🗄️ Persistencia local – Room / SQLite
 
