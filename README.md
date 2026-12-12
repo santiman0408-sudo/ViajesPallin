@@ -95,11 +95,11 @@ La base `viajes_pallin.db` contiene la tabla `destinos_turisticos`, con campos p
 
 **Estructura y persistencia local**
 
-![Estructura Room SQLite](evidencias/05_room_sqlite/estructura_room_sqlite.png)
+![Estructura Room SQLite](evidencias/Room%20%20SQLite/PERSISTENCIA_ROOM_SQLITE.png)
 
 **Registros de destinos**
 
-![Registros almacenados](evidencias/05_room_sqlite/registros_destinos.png)
+![Registros almacenados](evidencias/Room%20%20SQLite/Total%20de%20destinos..png)
 
 En la inspección previa se visualizaron 14 registros y se comprobó que permanecían disponibles después de cerrar y volver a abrir la aplicación.
 
@@ -118,13 +118,15 @@ En la inspección previa se visualizaron 14 registros y se comprobó que permane
 
 **Evidencia de usuarios registrados**
 
-![Firebase Authentication](evidencias/01_autenticacion/registro_firebase.png)
+![Firebase Authentication](evidencias/Registro%20de%20usuario/Registro%20de%20usuario.png)
 
 **Evidencias de Firestore**
 
-![Documentos en Firestore](evidencias/03_firebase/firestore_documentos.png)
+![Firebase Authentication](evidencias/Registro%20de%20usuario/Registro%20de%20usuario.png)
 
-![Reservas en Firestore](evidencias/03_firebase/reservas_firestore.png)
+![Documentos en Firestore](evidencias/Firebase/FIRESTORE_ESCRITURA.png)
+
+![Reservas en Firestore](evidencias/Firebase/Reservas%20en%20Firebase.png)
 
 > Las capturas muestran documentos almacenados en Firestore. No se afirma sincronización bidireccional o en tiempo real entre Room y Firestore, salvo que esa funcionalidad se implemente y pruebe expresamente.
 
@@ -132,23 +134,23 @@ En la inspección previa se visualizaron 14 registros y se comprobó que permane
 
 **Inicio de sesión**
 
-![Inicio de sesión](evidencias/01_autenticacion/inicio_sesion.png)
+![Inicio de sesión](evidencias/Inicio%20de%20sesi%C3%B3n/Inicio%20de%20sesion.png)
 
 **Panel principal**
 
-![Panel principal](evidencias/01_autenticacion/panel_principal.png)
+![Panel principal](evidencias/Inicio%20de%20sesi%C3%B3n/Dashboard.png)
 
 ## 📋 Gestión de reservas
 
 Las siguientes capturas documentan la visualización de reservas y la interfaz para cambiar el estado de una reserva.
 
-![Listado de reservas](evidencias/02_crud_reservas/listado_reservas.png)
+![Listado de reservas](evidencias/Gesti%C3%B3n%20de%20reservas/Mis%20reservas%20total.png)
 
-![Mis reservas](evidencias/02_crud_reservas/mis_reservas.png)
+![Mis reservas](evidencias/Gesti%C3%B3n%20de%20reservas/Mis%20reservas.png)
 
-![Diálogo de cambio de estado](evidencias/02_crud_reservas/dialogo_cambio_estado.png)
+![Diálogo de cambio de estado](evidencias/Gesti%C3%B3n%20de%20reservas/cambiar%20de%20estado%20Crud.png)
 
-![Estado de reserva](evidencias/02_crud_reservas/estado_actualizado.png)
+![Estado de reserva](evidencias/Gesti%C3%B3n%20de%20reservas/Cambio%20de%20estado.png)
 
 Los estados utilizados en la interfaz incluyen `PENDIENTE`, `CONFIRMADO` y `FINALIZADO`. Las capturas disponibles muestran consulta y actualización de estado; no se consideran por sí solas prueba independiente de creación y eliminación.
 
@@ -156,9 +158,9 @@ Los estados utilizados en la interfaz incluyen `PENDIENTE`, `CONFIRMADO` y `FINA
 
 Las siguientes capturas corresponden a la prueba del módulo de destinos durante el funcionamiento offline.
 
-![Destinos offline 1](evidencias/06_funcionamiento_offline/destinos_offline_1.png)
+![Destinos offline 1](evidencias/Funcionamiento%20offline/Funcionamiento%20offline.png)
 
-![Destinos offline 2](evidencias/06_funcionamiento_offline/destinos_offline_2.png)
+![Destinos offline 2](evidencias/Funcionamiento%20offline/Funcionamiento%20offline%202.png)
 
 La persistencia local permite consultar destinos previamente almacenados. La disponibilidad de servicios remotos como Geoapify y Firebase requiere conexión a Internet.
 
@@ -211,9 +213,9 @@ app/build/outputs/apk/debug/app-debug.apk
 
 ### Evidencias de instalación y ejecución
 
-![Aplicación instalada](evidencias/07_instalacion_emulador/aplicacion_instalada.png)
+![Aplicación instalada](evidencias/Instalaci%C3%B3n%20APK/APK.png)
 
-![Aplicación ejecutándose](evidencias/07_instalacion_emulador/aplicacion_ejecutandose.png)
+![Aplicación ejecutándose](evidencias/Instalaci%C3%B3n%20APK/pantalla%20principal..png)
 
 El equipo informó que el APK compiló correctamente y fue instalado y ejecutado en el emulador Pixel 9.
 
